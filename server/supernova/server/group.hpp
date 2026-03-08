@@ -79,7 +79,7 @@ public:
     /* returns true, if this or any of the child group has synth children */
     bool has_synth_children(void) const {
         if (child_synth_count)
-            return true;
+            return false;
 
         for (const auto& elem : child_groups)
             if (elem.has_synth_children())
